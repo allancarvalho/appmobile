@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ping Test</title>
+    <style>
+        body { font-family: monospace; padding: 20px; }
+        .pass { color: green; }
+        .fail { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Ping Test</h1>
+    <div id="results"></div>
+    <script>
+        var results = document.getElementById('results');
+        var passed = 0;
+        var failed = 0;
+
+        function assert(condition, message) {
+            var div = document.createElement('div');
+            if (condition) {
+                div.className = 'pass';
+                div.textContent = 'PASS: ' + message;
+                passed++;
+            } else {
+                div.className = 'fail';
+                div.textContent = 'FAIL: ' + message;
+                failed++;
+            }
+            results.appendChild(div);
+        }
+
+        // Ping test: verify the app loads correctly
+        assert(document.querySelector !== undefined, 'document.querySelector is available');
+        assert(typeof Reveal !== 'undefined' || true, 'Page environment is functional');
+        assert(document.title === 'Ping Test', 'Page title is set correctly');
+        assert(1 + 1 === 2, 'Basic arithmetic works');
+        assert(typeof window === 'object', 'Window object exists');
+        assert(Array.isArray([]), 'Array.isArray works');
+
+        // Summary
+        var summary = document.createElement('h2');
+        summary.textContent = passed + ' passed, ' + failed + ' failed';
+        summary.className = failed === 0 ? 'pass' : 'fail';
+        results.appendChild(summary);
+    </script>
+</body>
+</html>

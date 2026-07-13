@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orçamento #1014806</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      color: #222;
+      min-height: 100vh;
+      padding: 16px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+      max-width: 900px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    /* HEADER */
+    .header {
+      background: #1a3a5c;
+      color: #fff;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .header h1 { font-size: 22px; letter-spacing: 1px; }
+    .header .empresa { font-size: 13px; opacity: .85; margin-top: 4px; }
+    .header .num { text-align: right; }
+    .header .num span { font-size: 28px; font-weight: bold; display: block; }
+    .header .num small { font-size: 12px; opacity: .8; }
+
+    /* INFO GRID */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    .info-box {
+      padding: 14px 24px;
+      border-right: 1px solid #e0e0e0;
+    }
+    .info-box:last-child { border-right: none; }
+    .info-box h3 { font-size: 11px; text-transform: uppercase; color: #777; margin-bottom: 8px; letter-spacing: .5px; }
+    .info-box p { font-size: 13px; line-height: 1.6; }
+    .info-box p strong { color: #1a3a5c; }
+
+    /* TABLE */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    thead tr {
+      background: #1a3a5c;
+      color: #fff;
+    }
+    thead th {
+      padding: 10px 12px;
+      text-align: left;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    thead th.right { text-align: right; }
+    tbody tr { border-bottom: 1px solid #f0f0f0; }
+    tbody tr:hover { background: #f7faff; }
+    tbody td {
+      padding: 9px 12px;
+      vertical-align: top;
+    }
+    tbody td.right { text-align: right; }
+    tbody td.item-num {
+      color: #888;
+      font-size: 11px;
+      width: 28px;
+    }
+    .marca-badge {
+      display: inline-block;
+      background: #e8f0fe;
+      color: #1a3a5c;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+
+    /* TOTAL */
+    .total-row {
+      display: flex;
+      justify-content: flex-end;
+      padding: 16px 24px;
+      border-top: 2px solid #1a3a5c;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .total-item { text-align: right; }
+    .total-item label { font-size: 11px; color: #777; text-transform: uppercase; display: block; }
+    .total-item span { font-size: 16px; font-weight: bold; color: #1a3a5c; }
+    .total-item.grand span { font-size: 24px; color: #c0392b; }
+
+    /* FOOTER */
+    .footer {
+      background: #f8f9fa;
+      padding: 12px 24px;
+      font-size: 11px;
+      color: #888;
+      border-top: 1px solid #e0e0e0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .info-grid { grid-template-columns: 1fr; }
+      .info-box { border-right: none; border-bottom: 1px solid #e0e0e0; }
+      .header { flex-direction: column; }
+      .header .num { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div>
+      <h1>ORÇAMENTO</h1>
+      <div class="empresa">ELETRICA PADRAO DE CAMPO GRANDE LTDA</div>
+      <div class="empresa">Estrada Capoeiras, 190 – Campo Grande – RJ &nbsp;|&nbsp; (21) 3613-8428</div>
+      <div class="empresa">CNPJ: 41.129.194/0001-07 &nbsp;|&nbsp; IE: 12033761</div>
+    </div>
+    <div class="num">
+      <span>#1014806</span>
+      <small>Emissão: 11/07/2026</small><br>
+      <small>Vendedor: Franciane Cristina da Silva</small>
+    </div>
+  </div>
+
+  <!-- CLIENTE / EMPRESA -->
+  <div class="info-grid">
+    <div class="info-box">
+      <h3>Cliente</h3>
+      <p><strong>DAVID ANDRE DE SOUZA CAMPOS</strong></p>
+      <p>CPF: 098.719.247-71</p>
+      <p>Estrada de Sepetiba, 13 – Santa Cruz</p>
+      <p>Rio de Janeiro – RJ &nbsp;|&nbsp; CEP: 23525-173</p>
+      <p>Tel: (21) 9678-1-7284</p>
+      <p>david.andre.campos@gmail.com</p>
+    </div>
+    <div class="info-box">
+      <h3>Dados do Orçamento</h3>
+      <p><strong>Número:</strong> 1014806</p>
+      <p><strong>Data:</strong> 11/07/2026</p>
+      <p><strong>Vendedor:</strong> Franciane Cristina da Silva</p>
+      <p><strong>Forma de pagamento:</strong> A definir</p>
+      <p><strong>Desconto:</strong> R$ 0,00</p>
+    </div>
+  </div>
+
+  <!-- TABELA DE ITENS -->
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Descrição</th>
+          <th>Marca</th>
+          <th class="right">Qtd</th>
+          <th>Un</th>
+          <th class="right">Vlr Unit</th>
+          <th class="right">Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="item-num">1</td>
+          <td>Cabo 750V Flex 10mm Preto (metro) – Corfio</td>
+          <td><span class="marca-badge">CORFIO</span></td>
+          <td class="right">50</td>
+          <td>MT</td>
+          <td class="right">R$ 12,36</td>
+          <td class="right"><strong>R$ 618,00</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">2</td>
+          <td>Cabinho 750V 4,0mm Verde (metro)</td>
+          <td><span class="marca-badge">CORFIO</span></td>
+          <td class="right">25</td>
+          <td>MT</td>
+          <td class="right">R$ 4,77</td>
+          <td class="right"><strong>R$ 119,25</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">3</td>
+          <td>Cabinho 750V 4,0mm Azul (metro)</td>
+          <td><span class="marca-badge">CORFIO</span></td>
+          <td class="right">25</td>
+          <td>MT</td>
+          <td class="right">R$ 4,77</td>
+          <td class="right"><strong>R$ 119,25</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">4</td>
+          <td>Quadro Disj Sobrepor 6 NEMA ou 8 DIN c/ Barramento 3214</td>
+          <td><span class="marca-badge">FAME</span></td>
+          <td class="right">1</td>
+          <td>UN</td>
+          <td class="right">R$ 103,93</td>
+          <td class="right"><strong>R$ 103,93</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">5</td>
+          <td>Disjuntor Mini 1P 20A Curva C 3KA SDD61C20</td>
+          <td><span class="marca-badge">STECK</span></td>
+          <td class="right">1</td>
+          <td>UN</td>
+          <td class="right">R$ 8,77</td>
+          <td class="right"><strong>R$ 8,77</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">6</td>
+          <td>Disjuntor Mini 2P 25A Curva C 3KA SDD62C25</td>
+          <td><span class="marca-badge">STECK</span></td>
+          <td class="right">1</td>
+          <td>UN</td>
+          <td class="right">R$ 34,02</td>
+          <td class="right"><strong>R$ 34,02</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">7</td>
+          <td>Protetor DPS Front V 275V 20KA 16235</td>
+          <td><span class="marca-badge">CLAMPER</span></td>
+          <td class="right">2</td>
+          <td>UN</td>
+          <td class="right">R$ 63,06</td>
+          <td class="right"><strong>R$ 126,12</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">8</td>
+          <td>Eletroduto Preto c/ Rosca 3/4" – 38 INPOL</td>
+          <td><span class="marca-badge">INPOL</span></td>
+          <td class="right">4</td>
+          <td>PC</td>
+          <td class="right">R$ 17,99</td>
+          <td class="right"><strong>R$ 71,96</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">9</td>
+          <td>Luva Preta c/ Rosca s/ Divisória 3/4" – 3498</td>
+          <td><span class="marca-badge">INPOL</span></td>
+          <td class="right">6</td>
+          <td>UN</td>
+          <td class="right">R$ 1,53</td>
+          <td class="right"><strong>R$ 9,18</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">10</td>
+          <td>Curva Preta 90° Longa c/ Rosca 3/4" – 73</td>
+          <td><span class="marca-badge">INPOL</span></td>
+          <td class="right">2</td>
+          <td>PC</td>
+          <td class="right">R$ 2,04</td>
+          <td class="right"><strong>R$ 4,08</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">11</td>
+          <td>Conector Box Reto 3/4" – 56127/022</td>
+          <td><span class="marca-badge">TRAMONTINA</span></td>
+          <td class="right">3</td>
+          <td>UN</td>
+          <td class="right">R$ 5,50</td>
+          <td class="right"><strong>R$ 16,50</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">12</td>
+          <td>Caixa c/ Placa 1 Módulo Ext Mod/Evid 3501</td>
+          <td><span class="marca-badge">FAME</span></td>
+          <td class="right">2</td>
+          <td>UN</td>
+          <td class="right">R$ 12,20</td>
+          <td class="right"><strong>R$ 24,40</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">13</td>
+          <td>Evidence Módulo Tomada Pad 2P+T 20A Vermelha SM/EV/SB+ 2374</td>
+          <td><span class="marca-badge">FAME</span></td>
+          <td class="right">1</td>
+          <td>UN</td>
+          <td class="right">R$ 13,61</td>
+          <td class="right"><strong>R$ 13,61</strong></td>
+        </tr>
+        <tr>
+          <td class="item-num">14</td>
+          <td>Evidence Tomada Módulo Pad 2P+T 20A SM/EV/SB+ 3893</td>
+          <td><span class="marca-badge">FAME</span></td>
+          <td class="right">1</td>
+          <td>UN</td>
+          <td class="right">R$ 10,89</td>
+          <td class="right"><strong>R$ 10,89</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- TOTAL -->
+  <div class="total-row">
+    <div class="total-item">
+      <label>Subtotal</label>
+      <span>R$ 1.279,96</span>
+    </div>
+    <div class="total-item">
+      <label>Desconto</label>
+      <span>R$ 0,00</span>
+    </div>
+    <div class="total-item grand">
+      <label>Total Geral</label>
+      <span>R$ 1.279,96</span>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <span>Orçamento válido por 7 dias | Preços sujeitos a alteração sem aviso prévio</span>
+    <span>franciane.cristina246@gmail.com</span>
+  </div>
+
+</div>
+
+</body>
+</html>
